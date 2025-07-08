@@ -278,6 +278,9 @@ endif
 PRODUCT_PACKAGES += \
     android.hardware.drm@1.4-service.clearkey
 
+# eBPF
+ro.bpf.kver_override=5.4.299
+
 # fastbootd
 PRODUCT_PACKAGES += \
     fastbootd
